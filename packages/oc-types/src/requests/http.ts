@@ -91,6 +91,7 @@ export interface HttpRequestSettings {
   forwardAuthorizationHeader?: boolean | 'inherit';
   maxRedirects?: number | 'inherit';
   omitHeaders?: string[];
+  httpVersion?: 'auto' | 'http1' | 'http2' | 'inherit';
 }
 
 export interface HttpRequestExampleRequest {

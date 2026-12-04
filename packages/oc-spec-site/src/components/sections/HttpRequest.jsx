@@ -86,7 +86,8 @@ settings:
   followRedirects: true
   forwardAuthorizationHeader: true
   maxRedirects: 5
-  omitHeaders: []`;
+  omitHeaders: []
+  httpVersion: auto`;
 
   return (
     <section>
@@ -162,7 +163,7 @@ settings:
         <h3 className={typography.heading.h3}>Properties</h3>
         <PropertyTable 
           properties={httpRequestSettings.properties}
-          order={['encodeUrl', 'timeout', 'followRedirects', 'forwardAuthorizationHeader', 'maxRedirects', 'omitHeaders']}
+          order={['encodeUrl', 'timeout', 'followRedirects', 'forwardAuthorizationHeader', 'maxRedirects', 'omitHeaders', 'httpVersion']}
           required={httpRequestSettings.required}
         />
         

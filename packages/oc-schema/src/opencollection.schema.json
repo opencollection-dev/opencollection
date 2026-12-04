@@ -1763,6 +1763,11 @@
           "items": {
             "type": "string"
           }
+        },
+        "httpVersion": {
+          "type": "string",
+          "enum": ["auto", "http1", "http2", "inherit"],
+          "description": "HTTP version to use: auto (negotiate HTTP/2 via ALPN, fall back to HTTP/1.1), http1, http2, or inherit"
         }
       },
       "additionalProperties": false
@@ -1845,6 +1850,11 @@
             }
           ],
           "description": "Maximum number of redirects to follow"
+        },
+        "httpVersion": {
+          "type": "string",
+          "enum": ["auto", "http1", "http2", "inherit"],
+          "description": "HTTP version to use: auto (negotiate HTTP/2 via ALPN, fall back to HTTP/1.1), http1, http2, or inherit"
         }
       },
       "additionalProperties": false

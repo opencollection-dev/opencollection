@@ -194,7 +194,8 @@ settings:
   timeout: 30000
   followRedirects: true
   forwardAuthorizationHeader: true
-  maxRedirects: 5`;
+  maxRedirects: 5
+  httpVersion: auto`;
 
   return (
     <section>
@@ -270,7 +271,7 @@ settings:
         <h3 className={typography.heading.h3}>Properties</h3>
         <PropertyTable 
           properties={graphqlRequestSettings.properties}
-          order={['encodeUrl', 'timeout', 'followRedirects', 'forwardAuthorizationHeader', 'maxRedirects']}
+          order={['encodeUrl', 'timeout', 'followRedirects', 'forwardAuthorizationHeader', 'maxRedirects', 'httpVersion']}
           required={graphqlRequestSettings.required}
         />
         
