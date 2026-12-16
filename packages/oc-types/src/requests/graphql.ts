@@ -28,7 +28,7 @@ export interface GraphQLRequestSettings {
   followRedirects?: boolean | 'inherit';
   forwardAuthorizationHeader?: boolean | 'inherit';
   maxRedirects?: number | 'inherit';
-  httpVersion?: 'auto' | 'http1' | 'http2' | 'inherit';
+  httpVersion?: 'auto' | '1.1' | '2' | 'inherit';
 }
 
 export interface GraphQLRequestInfo {

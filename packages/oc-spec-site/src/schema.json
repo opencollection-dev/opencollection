@@ -1608,8 +1608,8 @@
         },
         "httpVersion": {
           "type": "string",
-          "enum": ["auto", "http1", "http2", "inherit"],
-          "description": "HTTP version to use: auto (negotiate HTTP/2 via ALPN, fall back to HTTP/1.1), http1, http2, or inherit"
+          "enum": ["auto", "1.1", "2", "inherit"],
+          "description": "HTTP version to use: auto (HTTP/2 when the server supports it, otherwise HTTP/1.1), \"1.1\", \"2\", or inherit"
         }
       },
       "additionalProperties": false
@@ -1695,8 +1695,8 @@
         },
         "httpVersion": {
           "type": "string",
-          "enum": ["auto", "http1", "http2", "inherit"],
-          "description": "HTTP version to use: auto (negotiate HTTP/2 via ALPN, fall back to HTTP/1.1), http1, http2, or inherit"
+          "enum": ["auto", "1.1", "2", "inherit"],
+          "description": "HTTP version to use: auto (HTTP/2 when the server supports it, otherwise HTTP/1.1), \"1.1\", \"2\", or inherit"
         }
       },
       "additionalProperties": false
